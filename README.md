@@ -54,4 +54,4 @@ claude mcp add haystack -- /Applications/Haystack.app/Contents/MacOS/mf --mcp
 
 ## Support
 
-Report problems or ask questions in [Issues](https://github.com/nullifyr/macfind/issues).
+Report problems or ask questions in [Issues](https://github.com/nullifyr/Haystack/issues).

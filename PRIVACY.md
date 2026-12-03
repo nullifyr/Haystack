@@ -16,4 +16,4 @@ Haystack: File Search (formerly MacFind) does not collect, store, transmit or sh
 To remove all Haystack data, delete the app, then delete the folder
 `~/Library/Group Containers/BVM4W42ZKJ.com.macfind`, which holds the index.
 
-Questions: open an issue at https://github.com/nullifyr/macfind/issues.
+Questions: open an issue at https://github.com/nullifyr/Haystack/issues.
